@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "zenofagents"
+version = "0.1.0"
+authors = [
+    {name = "Anuj Sadani", email = "anuj.sadani3@gmail.com"}
+]
+description = "The Zen of Agents: principles for deciding what an AI agent may do on its own. Printed on import."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+keywords = ["AI agents", "agentic AI", "LLM", "human oversight", "AI safety", "Zen"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+    "Topic :: Software Development",
+]
+
+[project.urls]
+Homepage = "https://github.com/asadani/zenofagents"
+Issues = "https://github.com/asadani/zenofagents/issues"
+Changelog = "https://github.com/asadani/zenofagents/blob/main/CHANGELOG.md"
+
+[project.scripts]
+zenofagents = "zenofagents.__main__:main"
+
+[tool.setuptools]
+packages = ["zenofagents"]
